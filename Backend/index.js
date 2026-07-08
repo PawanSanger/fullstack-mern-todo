@@ -1,3 +1,4 @@
+require("dotenv").config();
 const express = require("express");
 const dbConnection = require("./DbConnection");
 const cors = require("cors");
