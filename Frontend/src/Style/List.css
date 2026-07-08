@@ -1,0 +1,53 @@
+.task-list{
+    display:grid;
+    gap:10px;
+    list-style:none;
+    padding:0;
+    margin:20;
+    grid-template-columns:50px 1fr 2fr 200px;
+
+}
+.list-header{
+    font-weight:bold;
+    padding:10px;
+    border:1px solid #ccc;
+    background-color:#f0f0f0
+}
+.list-item{
+    padding:10px;
+    border:1px solid#ddd;
+    background-color: #fafafa
+}
+.Delete-item{
+    background: #dc3545;
+        color: white;
+        padding: 8px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: 0.3s;
+    
+}  
+.Delete-item:hover{
+    background-color: #9d4040
+}  
+
+.Update-item {
+    display: inline-block;
+    background: #198754;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-left: 10px;
+}
+.Update-item:hover{
+    background-color: #6e9521
+}  
+.action-btn {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}

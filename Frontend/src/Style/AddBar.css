@@ -1,0 +1,37 @@
+.container{
+	max-width:400px;
+    margin:50px auto;
+    padding: 30px;
+	border-radius: 12px;
+	background-color: #fff;
+	box-shadow: 0 4px 12px rgba(0, 0, 0,0.2);
+}
+label{
+    font-weight:600;
+    display:block;
+    color:#555;
+    margin:8px;
+}
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333
+}
+input,textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+    border:1px solid #ccc;
+    font-size:14px;
+    box-sizing:border-box;
+    border-radius: 7px;
+}
+button{
+    color:rgb(241, 234, 234);
+    background-color: rgb(108, 108, 242);
+    padding:12px;
+    border-radius: 7px;
+}
+button :hover{
+    background-color: rgb(60, 60, 225);
+}
